@@ -1,0 +1,26 @@
+{
+  "18": {
+    "n_rows": 519,
+    "avg_cnt": 258.98,
+    "avg_registered": 207.18,
+    "matches_spark": true
+  },
+  "17": {
+    "n_rows": 519,
+    "avg_cnt": 258.39,
+    "avg_registered": 206.72,
+    "matches_spark": true
+  },
+  "7": {
+    "n_rows": 519,
+    "avg_cnt": 257.91,
+    "avg_registered": 206.33,
+    "matches_spark": true
+  },
+  "8": {
+    "n_rows": 519,
+    "avg_cnt": 256.83,
+    "avg_registered": 205.47,
+    "matches_spark": true
+  }
+}

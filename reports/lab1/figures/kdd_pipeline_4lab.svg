@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="210" viewBox="0 0 960 210">
+  <rect width="960" height="210" fill="#ffffff"/>
+  <text x="18" y="24" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Sơ đồ pipeline 4 Lab ánh xạ theo quy trình KDD (Selection → Preprocessing → Transformation → Data Mining → Evaluation)</text>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+  <rect x="18" y="42" width="134" height="82" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="85" y="68" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="bold" fill="#0f172a">input (CSV)</text>
+  <text x="85" y="90" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="10.2" font-weight="bold" fill="#2563eb">Raw Data</text>
+  <text x="85" y="110" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="9.5" fill="#475569">KDD: Selection</text>
+  <line x1="154" y1="83" x2="174" y2="83" stroke="#2563eb" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="176" y="42" width="134" height="82" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+  <text x="243" y="68" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="bold" fill="#0f172a">Spark local[2]</text>
+  <text x="243" y="90" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="10.2" font-weight="bold" fill="#16a34a">Batch / Stream</text>
+  <text x="243" y="110" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="9.5" fill="#475569">Lab 1–2 Engine</text>
+  <line x1="312" y1="83" x2="332" y2="83" stroke="#2563eb" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="334" y="42" width="134" height="82" rx="8" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="401" y="68" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="bold" fill="#0f172a">Bronze Parquet</text>
+  <text x="401" y="90" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="10.2" font-weight="bold" fill="#ca8a04">Lab 2: Ingestion</text>
+  <text x="401" y="110" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="9.5" fill="#475569">KDD: Selection</text>
+  <line x1="470" y1="83" x2="490" y2="83" stroke="#2563eb" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="492" y="42" width="134" height="82" rx="8" fill="#fdf2f8" stroke="#db2777" stroke-width="2"/>
+  <text x="559" y="68" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="bold" fill="#0f172a">Silver</text>
+  <text x="559" y="90" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="10.2" font-weight="bold" fill="#db2777">Lab 3: Preprocessing</text>
+  <text x="559" y="110" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="9.5" fill="#475569">KDD: Clean/Transform</text>
+  <line x1="628" y1="83" x2="648" y2="83" stroke="#2563eb" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="650" y="42" width="134" height="82" rx="8" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="717" y="68" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="bold" fill="#0f172a">ML / ANN</text>
+  <text x="717" y="90" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="10.2" font-weight="bold" fill="#4f46e5">Lab 4: Modeling</text>
+  <text x="717" y="110" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="9.5" fill="#475569">KDD: Data Mining</text>
+  <line x1="786" y1="83" x2="806" y2="83" stroke="#2563eb" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="808" y="42" width="134" height="82" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+  <text x="875" y="68" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="bold" fill="#0f172a">Metrics</text>
+  <text x="875" y="90" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="10.2" font-weight="bold" fill="#475569">Lab 4: Evaluation</text>
+  <text x="875" y="110" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="9.5" fill="#475569">KDD: Interpretation</text>
+  <rect x="18" y="138" width="292" height="24" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+  <text x="164" y="154" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="10.5" font-weight="bold" fill="#1e3a8a">Lab 1: Thiết lập Spark &amp; Khảo sát CSV (hiện tại)</text>
+
+  <rect x="334" y="138" width="134" height="24" rx="4" fill="#fef9c3" stroke="#ca8a04" stroke-width="1"/>
+  <text x="401" y="154" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="10.5" font-weight="bold" fill="#854d0e">Lab 2: Ingestion</text>
+
+  <rect x="492" y="138" width="134" height="24" rx="4" fill="#fce7f3" stroke="#db2777" stroke-width="1"/>
+  <text x="559" y="154" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="10.5" font-weight="bold" fill="#9d174d">Lab 3: Preprocessing</text>
+
+  <rect x="650" y="138" width="292" height="24" rx="4" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1"/>
+  <text x="796" y="154" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="10.5" font-weight="bold" fill="#3730a3">Lab 4: Modeling &amp; Evaluation</text>
+
+  <text x="18" y="188" font-family="DejaVu Sans,Arial,sans-serif" font-size="10.8" fill="#334155">Vị trí trong pipeline: Ingestion (Lab 2) nạp CSV/stream vào Bronze Parquet → Preprocessing (Lab 3) làm sạch &amp; tạo đặc trưng tầng Silver → Modeling (Lab 4) huấn luyện ML/ANN &amp; đánh giá Metrics.</text>
+</svg>

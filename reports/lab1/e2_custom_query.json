@@ -1,0 +1,146 @@
+[
+  {
+    "hr": 18,
+    "n_rows": 519,
+    "avg_cnt": 258.98,
+    "avg_registered": 207.18
+  },
+  {
+    "hr": 17,
+    "n_rows": 519,
+    "avg_cnt": 258.39,
+    "avg_registered": 206.72
+  },
+  {
+    "hr": 7,
+    "n_rows": 519,
+    "avg_cnt": 257.91,
+    "avg_registered": 206.33
+  },
+  {
+    "hr": 8,
+    "n_rows": 519,
+    "avg_cnt": 256.83,
+    "avg_registered": 205.47
+  },
+  {
+    "hr": 13,
+    "n_rows": 519,
+    "avg_cnt": 164.19,
+    "avg_registered": 131.35
+  },
+  {
+    "hr": 9,
+    "n_rows": 519,
+    "avg_cnt": 163.45,
+    "avg_registered": 130.77
+  },
+  {
+    "hr": 20,
+    "n_rows": 519,
+    "avg_cnt": 162.97,
+    "avg_registered": 130.37
+  },
+  {
+    "hr": 10,
+    "n_rows": 519,
+    "avg_cnt": 162.67,
+    "avg_registered": 130.13
+  },
+  {
+    "hr": 14,
+    "n_rows": 519,
+    "avg_cnt": 162.16,
+    "avg_registered": 129.73
+  },
+  {
+    "hr": 12,
+    "n_rows": 519,
+    "avg_cnt": 161.74,
+    "avg_registered": 129.39
+  },
+  {
+    "hr": 19,
+    "n_rows": 519,
+    "avg_cnt": 161.09,
+    "avg_registered": 128.88
+  },
+  {
+    "hr": 15,
+    "n_rows": 519,
+    "avg_cnt": 160.85,
+    "avg_registered": 128.67
+  },
+  {
+    "hr": 16,
+    "n_rows": 519,
+    "avg_cnt": 160.62,
+    "avg_registered": 128.49
+  },
+  {
+    "hr": 11,
+    "n_rows": 519,
+    "avg_cnt": 160.29,
+    "avg_registered": 128.26
+  },
+  {
+    "hr": 22,
+    "n_rows": 519,
+    "avg_cnt": 74.57,
+    "avg_registered": 59.65
+  },
+  {
+    "hr": 0,
+    "n_rows": 519,
+    "avg_cnt": 74.15,
+    "avg_registered": 59.32
+  },
+  {
+    "hr": 4,
+    "n_rows": 519,
+    "avg_cnt": 73.99,
+    "avg_registered": 59.23
+  },
+  {
+    "hr": 6,
+    "n_rows": 519,
+    "avg_cnt": 73.67,
+    "avg_registered": 58.96
+  },
+  {
+    "hr": 2,
+    "n_rows": 519,
+    "avg_cnt": 73.43,
+    "avg_registered": 58.76
+  },
+  {
+    "hr": 1,
+    "n_rows": 519,
+    "avg_cnt": 72.49,
+    "avg_registered": 58.0
+  },
+  {
+    "hr": 21,
+    "n_rows": 519,
+    "avg_cnt": 72.19,
+    "avg_registered": 57.75
+  },
+  {
+    "hr": 23,
+    "n_rows": 519,
+    "avg_cnt": 72.1,
+    "avg_registered": 57.69
+  },
+  {
+    "hr": 3,
+    "n_rows": 519,
+    "avg_cnt": 71.84,
+    "avg_registered": 57.5
+  },
+  {
+    "hr": 5,
+    "n_rows": 519,
+    "avg_cnt": 71.0,
+    "avg_registered": 56.8
+  }
+]
